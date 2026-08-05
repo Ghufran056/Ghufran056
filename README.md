@@ -46,6 +46,7 @@ I'm a Computer Science student passionate about building intelligent application
 
 * Git
 * GitHub
+* AWS
 * VS Code
 * Firebase
 * Netlify
@@ -105,7 +106,7 @@ A modern developer portfolio showcasing projects, skills, and experience.
 
 * 💼 LinkedIn: *(www.linkedin.com/in/ghufran-shah-1528972bb)*
 * 📧 Email: *(shahghufran40@gmail.com)*
-* 🌐 Portfolio: *(coming soon)*
+* 🌐 Portfolio: *(https://portfolio-sigma-snowy-rs5l91yibf.vercel.app/)*
 
 ---
 
